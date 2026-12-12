@@ -1,0 +1,38 @@
+.checkout-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, .72fr); gap: clamp(36px, 7vw, 88px); padding: 10px 0 96px; }
+    .checkout-heading { margin: 0 0 10px; font-family: var(--serif); font-size: clamp(36px, 5vw, 56px); font-weight: 500; letter-spacing: -.05em; }
+    .checkout-intro { margin: 0 0 28px; color: var(--muted); font-size: 13px; line-height: 1.7; }
+    .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 19px 16px; }
+    .field { display: flex; flex-direction: column; gap: 8px; }
+    .field-wide { grid-column: 1 / -1; }
+    .field label, .payment-title { color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+    .form-control {
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 13px;
+      border: 1px solid var(--line);
+      border-radius: 0;
+      background: rgba(50, 29, 59, .7);
+      color: var(--ink);
+      font-size: 13px;
+    }
+
+    textarea.form-control { min-height: 104px; resize: vertical; }
+    .form-control::placeholder { color: #96839a; }
+    .payment-box { margin-top: 24px; padding: 17px; border: 1px solid var(--line); }
+    .payment-option { display: flex; align-items: center; gap: 11px; margin-top: 14px; font-size: 13px; }
+    .payment-option input { accent-color: var(--gold); }
+    .payment-note { margin: 9px 0 0 25px; color: var(--muted); font-size: 11px; line-height: 1.6; }
+    .form-error { min-height: 20px; margin: 14px 0 0; color: #ffaaa6; font-size: 12px; line-height: 1.5; }
+    .order-summary { align-self: start; padding: 20px; border: 1px solid var(--line); background: rgba(50, 29, 59, .62); }
+    .summary-title { margin: 0 0 17px; font-family: var(--serif); font-size: 23px; font-weight: 500; }
+    .summary-product { display: grid; grid-template-columns: 102px 1fr; gap: 17px; align-items: center; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+    .summary-image { display: grid; width: 102px; height: 120px; place-items: center; background: var(--bg-soft); }
+    .summary-image img { width: 92%; height: 92%; object-fit: contain; }
+    .summary-name { margin: 0 0 6px; font-family: var(--serif); font-size: 17px; font-weight: 500; line-height: 1.3; }
+    .summary-meta { margin: 3px 0; color: var(--muted); font-size: 11px; line-height: 1.5; }
+    .summary-row { display: flex; justify-content: space-between; gap: 16px; margin: 13px 0; color: var(--muted); font-size: 12px; }
+    .summary-row strong { color: var(--ink); font-weight: 600; text-align: right; }
+    .summary-total { margin-top: 16px; padding-top: 17px; border-top: 1px solid var(--line); color: var(--ink); font-size: 14px; }
+    .summary-total strong { color: var(--gold-bright); font-size: 20px; }
+    .confirm-order { width: 100%; margin-top: 12px; }
+    

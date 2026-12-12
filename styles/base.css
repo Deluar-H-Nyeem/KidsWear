@@ -1,0 +1,117 @@
+@font-face {
+      font-family: "Li Alinur Bihongo Unicode";
+      src: url("../assets/fonts/Li Alinur Bihongo Unicode.ttf") format("truetype");
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+    }
+
+    :root {
+      color-scheme: dark;
+      --bg: #211329;
+      --bg-soft: #2b1933;
+      --panel: #321d3b;
+      --panel-light: #3a2443;
+      --ink: #fff7ec;
+      --muted: #c9b9c9;
+      --gold: #d7b477;
+      --gold-bright: #f0d199;
+      --line: rgba(235, 206, 164, .2);
+      --plum: #422648;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Inter, system-ui, sans-serif;
+      --bn-sans: "Li Alinur Bihongo Unicode", "Noto Sans Bengali", sans-serif;
+      font-family: var(--sans);
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    :root[lang="bn"] {
+      --serif: var(--bn-sans);
+      --sans: var(--bn-sans);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { min-width: 320px; background: var(--bg); scroll-behavior: smooth; }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 50% -15%, rgba(119, 68, 109, .3), transparent 48%),
+        linear-gradient(160deg, #281630 0%, var(--bg) 42%, #1c1024 100%);
+      color: var(--ink);
+    }
+
+    button, input, select, textarea { font: inherit; }
+    a { color: inherit; }
+    button { color: inherit; }
+    img { display: block; max-width: 100%; }
+    [hidden] { display: none !important; }
+
+    .site-header {
+      position: sticky;
+      z-index: 20;
+      top: 0;
+      display: flex;
+      min-height: 82px;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px max(5vw, 22px);
+      border-bottom: 1px solid rgba(235, 206, 164, .12);
+      background: rgba(33, 19, 41, .92);
+      backdrop-filter: blur(18px);
+    }
+
+    .logo {
+      color: var(--ink);
+      font-size: clamp(24px, 2.2vw, 32px);
+      font-weight: 700;
+      letter-spacing: -.065em;
+      line-height: 1;
+      text-decoration: none;
+    }
+
+    .logo, .language-button[data-language="en"] { font-family: "DM Sans", Inter, system-ui, sans-serif; }
+    .logo span { color: var(--gold); }
+
+    .top-nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(20px, 3.2vw, 48px);
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+
+    .top-nav a { text-decoration: none; transition: color .2s ease; }
+    .top-nav a:hover, .top-nav a:focus-visible { color: var(--gold-bright); }
+    .language-switch { display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid var(--line); background: rgba(50, 29, 59, .66); }
+    .language-button { min-height: 29px; padding: 0 9px; border: 0; background: transparent; color: var(--muted); font-size: 10px; font-weight: 700; cursor: pointer; transition: background .2s ease, color .2s ease; }
+    .language-button[aria-pressed="true"] { background: var(--gold); color: #28152f; }
+    .language-button:hover:not([aria-pressed="true"]) { color: var(--gold-bright); }
+
+    .page { min-height: 70vh; }
+    .page-enter { animation: page-enter .58s cubic-bezier(.22,.75,.18,1) both; }
+    @keyframes page-enter {
+      from { opacity: .72; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .wrap { width: min(1240px, calc(100% - 64px)); margin: 0 auto; }
+    .eyebrow {
+      margin: 0;
+      color: var(--gold);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .28em;
+      line-height: 1.6;
+      text-transform: uppercase;
+    }
+
+    

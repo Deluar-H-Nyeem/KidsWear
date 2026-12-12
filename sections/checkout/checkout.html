@@ -1,0 +1,41 @@
+<section class="page wrap" id="checkout-page" hidden>
+      <div class="breadcrumbs"><a href="./index.html" data-i18n="navFeatured">Featured</a><span>/</span><a id="checkout-back" href="./index.html">Product</a><span>/</span><span data-i18n="checkout">Checkout</span></div>
+      <div class="checkout-layout">
+        <section>
+          <p class="eyebrow" data-i18n="cashOnDelivery">Cash on delivery</p>
+          <h1 class="checkout-heading" data-i18n="deliveryDetails">Delivery details</h1>
+          <p class="checkout-intro" data-i18n="checkoutIntro">Share your contact and delivery information. Order details will open in a WhatsApp chat with ChildWear; review the message and press Send to place your order.</p>
+          <form id="order-form" novalidate>
+            <div class="form-grid">
+              <div class="field field-wide">
+                <label for="customer-name" data-i18n="fullName">Full name</label>
+                <input class="form-control" id="customer-name" name="name" autocomplete="name" maxlength="80" required placeholder="Your full name" data-i18n-placeholder="namePlaceholder">
+              </div>
+              <div class="field field-wide">
+                <label for="customer-phone" data-i18n="phoneNumber">Phone number</label>
+                <input class="form-control" id="customer-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" pattern="[0-9+ ]{8,20}" required placeholder="+880 1XXXXXXXXX">
+              </div>
+              <div class="field field-wide">
+                <label for="customer-address" data-i18n="fullAddress">Full delivery address</label>
+                <textarea class="form-control" id="customer-address" name="address" autocomplete="street-address" maxlength="400" required placeholder="House, road, area and any delivery directions" data-i18n-placeholder="addressPlaceholder"></textarea>
+              </div>
+              <div class="field field-wide">
+                <label for="delivery-zone" data-i18n="deliveryArea">Delivery area</label>
+                <select class="form-control" id="delivery-zone" name="deliveryZone" required>
+                  <option value="inside_dhaka" data-i18n="insideDhaka">Inside Dhaka — ৳50</option>
+                  <option value="outside_dhaka" data-i18n="outsideDhaka">Outside Dhaka — ৳150</option>
+                </select>
+              </div>
+            </div>
+            <div class="payment-box">
+              <p class="payment-title" data-i18n="paymentMethod">Payment method</p>
+              <label class="payment-option"><input type="radio" name="payment" value="cash_on_delivery" checked required> <span data-i18n="cashOnDelivery">Cash on delivery</span></label>
+              <p class="payment-note" data-i18n="paymentNote">Pay the order total in cash when your parcel arrives.</p>
+            </div>
+            <p class="form-error" id="form-error" role="alert"></p>
+            <button class="primary-button confirm-order" id="submit-order" type="submit"><span data-i18n="orderNow">Order now</span><span aria-hidden="true">→</span></button>
+          </form>
+        </section>
+        <aside class="order-summary" id="order-summary" aria-label="Order summary" data-i18n-aria="orderSummary"></aside>
+      </div>
+    </section>

@@ -1,0 +1,86 @@
+.winter-atmosphere {
+  position: fixed;
+  z-index: 10;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.winter-fog {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 42% 18% at 18% 78%, rgba(183, 218, 237, .22), transparent 100%),
+    radial-gradient(ellipse 46% 17% at 79% 58%, rgba(217, 232, 241, .18), transparent 100%),
+    radial-gradient(ellipse 56% 22% at 54% 102%, rgba(220, 237, 245, .2), transparent 100%);
+  filter: blur(20px);
+  opacity: .82;
+  animation: winter-fog-drift 34s ease-in-out infinite alternate;
+}
+
+.winter-fog::before,
+.winter-fog::after {
+  position: absolute;
+  width: 72%;
+  height: 30%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(221, 237, 245, .2), rgba(201, 224, 237, .08) 42%, transparent 74%);
+  content: "";
+  filter: blur(20px);
+}
+
+.winter-fog::before {
+  bottom: 12%;
+  left: -18%;
+}
+
+.winter-fog::after {
+  top: 34%;
+  right: -24%;
+  opacity: .72;
+}
+
+.winter-crystal {
+  position: absolute;
+  top: -48px;
+  left: var(--crystal-left);
+  width: var(--crystal-size);
+  height: var(--crystal-size);
+  background: url("../assets/winter/snow-crystal.svg") center / contain no-repeat;
+  filter: drop-shadow(0 0 5px rgba(222, 243, 255, .7));
+  opacity: 0;
+  animation: winter-crystal-fall var(--crystal-duration) linear var(--crystal-delay) infinite;
+  will-change: transform, opacity;
+}
+
+.winter-crystal--01 { --crystal-left: 5%; --crystal-size: 17px; --crystal-duration: 27s; --crystal-delay: -12s; --crystal-drift: 6vw; --crystal-rotation: 210deg; }
+.winter-crystal--02 { --crystal-left: 13%; --crystal-size: 23px; --crystal-duration: 34s; --crystal-delay: -25s; --crystal-drift: -5vw; --crystal-rotation: -180deg; }
+.winter-crystal--03 { --crystal-left: 21%; --crystal-size: 14px; --crystal-duration: 24s; --crystal-delay: -8s; --crystal-drift: 8vw; --crystal-rotation: 240deg; }
+.winter-crystal--04 { --crystal-left: 29%; --crystal-size: 19px; --crystal-duration: 31s; --crystal-delay: -19s; --crystal-drift: -7vw; --crystal-rotation: -210deg; }
+.winter-crystal--05 { --crystal-left: 37%; --crystal-size: 25px; --crystal-duration: 36s; --crystal-delay: -30s; --crystal-drift: 5vw; --crystal-rotation: 180deg; }
+.winter-crystal--06 { --crystal-left: 45%; --crystal-size: 15px; --crystal-duration: 26s; --crystal-delay: -6s; --crystal-drift: -6vw; --crystal-rotation: -240deg; }
+.winter-crystal--07 { --crystal-left: 53%; --crystal-size: 21px; --crystal-duration: 33s; --crystal-delay: -21s; --crystal-drift: 7vw; --crystal-rotation: 210deg; }
+.winter-crystal--08 { --crystal-left: 61%; --crystal-size: 16px; --crystal-duration: 25s; --crystal-delay: -15s; --crystal-drift: -8vw; --crystal-rotation: -180deg; }
+.winter-crystal--09 { --crystal-left: 69%; --crystal-size: 24px; --crystal-duration: 35s; --crystal-delay: -29s; --crystal-drift: 6vw; --crystal-rotation: 240deg; }
+.winter-crystal--10 { --crystal-left: 77%; --crystal-size: 14px; --crystal-duration: 23s; --crystal-delay: -10s; --crystal-drift: -5vw; --crystal-rotation: -210deg; }
+.winter-crystal--11 { --crystal-left: 84%; --crystal-size: 20px; --crystal-duration: 30s; --crystal-delay: -18s; --crystal-drift: 7vw; --crystal-rotation: 180deg; }
+.winter-crystal--12 { --crystal-left: 91%; --crystal-size: 16px; --crystal-duration: 28s; --crystal-delay: -24s; --crystal-drift: -7vw; --crystal-rotation: -240deg; }
+.winter-crystal--13 { --crystal-left: 33%; --crystal-size: 13px; --crystal-duration: 39s; --crystal-delay: -34s; --crystal-drift: 8vw; --crystal-rotation: 210deg; }
+.winter-crystal--14 { --crystal-left: 73%; --crystal-size: 18px; --crystal-duration: 37s; --crystal-delay: -32s; --crystal-drift: -6vw; --crystal-rotation: -180deg; }
+
+@keyframes winter-crystal-fall {
+  0% { opacity: 0; transform: translate3d(0, -8vh, 0) rotate(0); }
+  12% { opacity: .72; }
+  88% { opacity: .56; }
+  100% { opacity: 0; transform: translate3d(var(--crystal-drift), 112vh, 0) rotate(var(--crystal-rotation)); }
+}
+
+@keyframes winter-fog-drift {
+  from { transform: translate3d(-1.5%, 0, 0) scale(1); }
+  to { transform: translate3d(1.5%, -1%, 0) scale(1.04); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .winter-crystal { display: none; }
+  .winter-fog { animation: none !important; }
+}

@@ -1,0 +1,57 @@
+:root[lang="bn"] .top-nav,
+    :root[lang="bn"] .eyebrow,
+    :root[lang="bn"] .attribute-label,
+    :root[lang="bn"] .featured-topline,
+    :root[lang="bn"] .featured-index-label,
+    :root[lang="bn"] .featured-hint,
+    :root[lang="bn"] .primary-button { letter-spacing: 0; }
+
+    :root[lang="bn"] .top-nav { font-size: 12px; }
+    :root[lang="bn"] .featured-topline { font-size: 11px; line-height: 1.4; }
+    :root[lang="bn"] .featured-offer { font-size: 11px; letter-spacing: 0; }
+    :root[lang="bn"] .featured-index-label { font-size: 10px; line-height: 1.45; }
+    :root[lang="bn"] .featured-hint { font-size: 10px; line-height: 1.4; }
+    :root[lang="bn"] .section-meta { font-size: 14px; }
+    :root[lang="bn"] .card-title { font-size: 21px; }
+    :root[lang="bn"] .card-description { font-size: 13px; line-height: 1.7; }
+    :root[lang="bn"] .card-label { font-size: 10px; letter-spacing: 0; }
+    :root[lang="bn"] .price { font-size: 16px; }
+    :root[lang="bn"] .price small { font-size: 11px; }
+    :root[lang="bn"] .eyebrow { font-size: 12px; }
+    :root[lang="bn"] .detail-description { font-size: 15px; line-height: 1.75; }
+    :root[lang="bn"] .attribute-label { font-size: 12px; }
+    :root[lang="bn"] .color-name { font-size: 14px; }
+    :root[lang="bn"] .size-option { font-size: 14px; }
+    :root[lang="bn"] .size-note,
+    :root[lang="bn"] .size-error { font-size: 13px; }
+    :root[lang="bn"] .perk { font-size: 13px; }
+    :root[lang="bn"] .perk strong { font-size: 12px; letter-spacing: 0; }
+    :root[lang="bn"] .feature-list li { font-size: 14px; }
+    :root[lang="bn"] .checkout-intro { font-size: 15px; }
+    :root[lang="bn"] .field label,
+    :root[lang="bn"] .payment-title { font-size: 12px; }
+    :root[lang="bn"] .field input,
+    :root[lang="bn"] .field select,
+    :root[lang="bn"] .payment-option,
+    :root[lang="bn"] .payment-note { font-size: 14px; }
+    :root[lang="bn"] .summary-name { font-size: 19px; }
+    :root[lang="bn"] .summary-meta,
+    :root[lang="bn"] .summary-row { font-size: 13px; }
+    :root[lang="bn"] .summary-total { font-size: 15px; }
+    :root[lang="bn"] .confirmation p { font-size: 15px; }
+    :root[lang="bn"] .footer-contact,
+    :root[lang="bn"] .font-credit { font-size: 13px; }
+
+    @media (max-width: 680px) {
+      :root[lang="bn"] .top-nav { font-size: 11px; }
+      :root[lang="bn"] .featured-topline { font-size: 10px; }
+      :root[lang="bn"] .featured-offer { font-size: 10px; }
+      :root[lang="bn"] .featured-index-label { font-size: 9px; }
+      :root[lang="bn"] .featured-hint { font-size: 9px; }
+      :root[lang="bn"] .card-title { font-size: 18px; }
+      :root[lang="bn"] .card-description { font-size: 12px; }
+      :root[lang="bn"] .card-label { font-size: 9px; }
+      :root[lang="bn"] .section-meta { font-size: 12px; }
+    }
+
+    

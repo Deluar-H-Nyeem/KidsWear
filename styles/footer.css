@@ -1,0 +1,17 @@
+.site-footer {
+      padding: 32px max(5vw, 22px);
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.8;
+      text-align: center;
+    }
+
+    .site-footer strong { color: var(--gold-bright); font-weight: 600; }
+    .footer-contact { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px 24px; margin-top: 12px; font-size: 12px; }
+    .footer-contact a { color: var(--ink); text-decoration: none; text-underline-offset: 3px; transition: color .2s ease; }
+    .footer-contact a:hover, .footer-contact a:focus-visible { color: var(--gold-bright); text-decoration: underline; }
+    .font-credit { display: block; margin-top: 8px; }
+    .font-credit a { color: var(--gold-bright); text-underline-offset: 3px; }
+
+    
