@@ -1,0 +1,16 @@
+{
+  "name": "kidswear",
+  "version": "1.0.0",
+  "description": "ChildWear - Little looks, lovely moments",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static HTML build complete'"
+  },
+  "keywords": ["kidswear", "childwear", "ecommerce"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
